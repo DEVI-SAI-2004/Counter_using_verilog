@@ -1,0 +1,25 @@
+VCD info: dumpfile wave.vcd opened for output.
+t=0 rst=1 count= x
+t=5000 rst=1 count= 0
+t=20000 rst=0 count= 0
+t=25000 rst=0 count= 1
+t=35000 rst=0 count= 2
+t=45000 rst=0 count= 3
+t=55000 rst=0 count= 4
+t=65000 rst=0 count= 5
+t=75000 rst=0 count= 6
+t=85000 rst=0 count= 7
+t=95000 rst=0 count= 8
+t=105000 rst=0 count= 9
+t=115000 rst=0 count=10
+t=125000 rst=0 count=11
+t=135000 rst=0 count=12
+t=145000 rst=0 count=13
+t=155000 rst=0 count=14
+t=165000 rst=0 count=15
+t=175000 rst=0 count= 0
+t=185000 rst=0 count= 1
+t=195000 rst=0 count= 2
+t=205000 rst=0 count= 3
+t=215000 rst=0 count= 4
+tb_count.v:12: $finish called at 220000 (1ps)

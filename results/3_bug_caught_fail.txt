@@ -1,0 +1,31 @@
+FAIL t=30000 count= 2 expected= 1
+FAIL t=40000 count= 4 expected= 2
+FAIL t=50000 count= 6 expected= 3
+FAIL t=60000 count= 8 expected= 4
+FAIL t=70000 count=10 expected= 5
+FAIL t=80000 count=12 expected= 6
+FAIL t=90000 count=14 expected= 7
+FAIL t=100000 count= 0 expected= 8
+FAIL t=110000 count= 2 expected= 9
+FAIL t=120000 count= 4 expected=10
+FAIL t=130000 count= 6 expected=11
+FAIL t=140000 count= 8 expected=12
+FAIL t=150000 count=10 expected=13
+FAIL t=160000 count=12 expected=14
+FAIL t=170000 count=14 expected=15
+FAIL t=190000 count= 2 expected= 1
+FAIL t=200000 count= 4 expected= 2
+FAIL t=210000 count= 6 expected= 3
+FAIL t=220000 count= 8 expected= 4
+FAIL t=230000 count=10 expected= 5
+FAIL t=240000 count=12 expected= 6
+FAIL t=250000 count=14 expected= 7
+FAIL t=260000 count= 0 expected= 8
+FAIL t=270000 count= 2 expected= 9
+FAIL t=280000 count= 4 expected=10
+FAIL t=290000 count= 6 expected=11
+FAIL t=300000 count= 8 expected=12
+FAIL t=310000 count=10 expected=13
+FAIL t=320000 count=12 expected=14
+FAIL: 29 errors
+tb_check.v:31: $finish called at 322000 (1ps)

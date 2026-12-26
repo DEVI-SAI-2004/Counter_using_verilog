@@ -1,0 +1,2 @@
+PASS: all checks matched
+tb_check.v:31: $finish called at 322000 (1ps)
